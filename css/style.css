@@ -1,0 +1,30 @@
+@charset "utf-8";
+/* CSS Document */
+body {background-color: black}
+
+#Logo {float:left;}
+#Icon {float:right;}
+#Page {clear:both; border-top: solid black 2px;border-bottom: solid black 2px; }
+
+#Page a {font-family:Impact; word-spacing:30px;text-decoration-line:none;color:black;}
+
+#Page a:hover {color:darkorange;}
+#Page a:link {}
+
+#Titles {color:orange; border-bottom: solid black 2px}
+
+#left {float:left; width:650px}
+
+#right {float:right; width:250px}                                                                                                                                                                                                                    
+#copyright  {
+  clear: both;
+  border-top: solid 2px black;
+  padding: 0px 0px 0px 325px;
+}
+
+#smallimages img {border:solid black 1px;padding:10px 10px 10px 10px;margin:10px 10px 10px 10px}
+
+
+#kotak {background-color:blanchedalmond; width:900px; margin:0px auto 0px auto;}
+
+#gallery {float:left;}
